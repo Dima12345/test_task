@@ -15,6 +15,7 @@ RSpec.describe Posting, type: :model do
                     "ions/looking-for-an-identity-and-access-management-product-for-an-energy-and-utility-organ"\
                     "ization\">Looking for an Identity and Access Management product for an energy and utility organization</a></li>"
 
+    # Should be expected_response (it's not a responce)
     response = {
       'alt' => 'Spotlight #3 - a community digest',
       'src' => 'https://images.peerspot.com/image/upload/c_limit,f_auto,q_auto,w_550/bvvrzbv97pp5srg612le16pv99rg.jpg',
@@ -23,6 +24,8 @@ RSpec.describe Posting, type: :model do
 
     let(:posting) { insert :posting, body: posting_body, type: 'Article' }
 
+    # This test checks nothing (work of let and maybe that 24 string is valid posting, but better do it 
+    # via validation specs)
     it 'should be an Article model' do
       expect(posting.type).to eq('Article')
       expect(posting.body).to eq(posting_body)

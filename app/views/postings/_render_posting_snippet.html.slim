@@ -1,5 +1,10 @@
+-# Query to DB from views is not good
+-# Try send it from controller like a @image
+-# Try to send posting from controller like @posting
+
 -image = posting.article_with_image
 -if image
+  -# Move this to another partial _post_image or _main_post_image
   figure id="img_#{posting.id}"
     img src="#{image['src']}" alt="#{image['alt'] || posting.title}" data-image="#{image['data-image']}"
 .teaser id="teaser_#{posting.id}"
