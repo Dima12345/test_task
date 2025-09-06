@@ -19,13 +19,23 @@ If an Article contains multiple images, only the first image should be displayed
 You are the developer assigned to review the code that was created for this feature. There are many ways this code could be improved.
 As you review the code, try to answer the following questions:
 
-- Does the code work?
-- What are the shortcomings of this implementation?
-- Does the code adhere to best practices?
+## Does the code work? 
+- not in all cases
+## What are the shortcomings of this implementation?
+- this code broken for a lot of possible cases
+- this code should be simplier
+- regex is not good solution if we can use some tools for this
+
+## Does the code adhere to best practices?
+- No
+
+## I added some recomendations in comments
 - How might you implement this differently?
 
 #### RSpec
 The code includes a unit test, which passes. What is wrong with this unit test? How could it be improved?
+- some tests not needed
+- See comments, please
 
 ### Instructions
 Fork this repository. You can either add comments to the existing code explaining what is wrong and/or what you would change and why. 
